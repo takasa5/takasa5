@@ -33,7 +33,7 @@
   <tr>
     <td valign="top" width="50%">
       <b>🎵 Now playing</b><br />
-      <a href="https://open.spotify.com/user/31ygta77bna6yas5r6kxch7nlxfm" target="_blank">
+      <a href="https://www.last.fm/user/tixino" target="_blank">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=wave" />
           <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=light&amp;username=off&amp;count=3&amp;footer=wave" />
