@@ -18,7 +18,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=takasa5&theme=tokyonight&hide_border=true&show_icons=true&hide_rank=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=takasa5&theme=default&show_icons=true&hide_rank=true" />
-    <img src="https://github-stats-extended.vercel.app/api?username=takasa5&theme=tokyonight&hide_border=true&show_icons=true&hide_rank=true" alt="GitHub stats" height="165" />
+    <img src="https://github-stats-extended.vercel.app/api?username=takasa5&theme=tokyonight&hide_border=true&show_icons=true&hide_rank=true&footer=wave" alt="GitHub stats" height="165" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=takasa5&theme=tokyonight&hide_border=true" />
