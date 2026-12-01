@@ -18,7 +18,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=takasa5&theme=tokyonight&hide_border=true&show_icons=true&hide_rank=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=takasa5&theme=default&show_icons=true&hide_rank=true" />
-    <img src="https://github-stats-extended.vercel.app/api?username=takasa5&theme=tokyonight&hide_border=true&show_icons=true&hide_rank=true&footer=wave" alt="GitHub stats" height="165" />
+    <img src="https://github-stats-extended.vercel.app/api?username=takasa5&theme=tokyonight&hide_border=true&show_icons=true&hide_rank=true" alt="GitHub stats" height="165" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=takasa5&theme=tokyonight&hide_border=true" />
@@ -35,9 +35,9 @@
       <b>🎵 Now playing</b><br />
       <a href="https://open.spotify.com/user/31ygta77bna6yas5r6kxch7nlxfm" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=off" />
-          <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=light&amp;username=off&amp;count=3&amp;footer=off" />
-          <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=off" alt="Spotify recently played" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=wave" />
+          <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=light&amp;username=off&amp;count=3&amp;footer=wave" />
+          <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=wave" alt="Spotify recently played" width="100%" />
         </picture>
       </a>
     </td>
