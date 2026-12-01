@@ -33,11 +33,11 @@
   <tr>
     <td valign="top" width="50%">
       <b>🎵 Now playing</b><br />
-      <a href="https://www.last.fm/user/tixino" target="_blank">
+      <a href="https://open.spotify.com/user/31ygta77bna6yas5r6kxch7nlxfm" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=tixino&amp;theme=dark&amp;username=0&amp;count=3&amp;stats=compact&amp;footer=off" />
-          <source media="(prefers-color-scheme: light)" srcset="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=tixino&amp;theme=light&amp;username=0&amp;count=3&amp;stats=compact&amp;footer=off" />
-          <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=tixino&amp;theme=dark&amp;username=0&amp;count=3&amp;stats=compact&amp;footer=off" alt="Last.fm recently played" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=off" />
+          <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=light&amp;username=off&amp;count=3&amp;footer=off" />
+          <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ygta77bna6yas5r6kxch7nlxfm&amp;theme=dark&amp;username=off&amp;count=3&amp;footer=off" alt="Spotify recently played" width="100%" />
         </picture>
       </a>
     </td>
